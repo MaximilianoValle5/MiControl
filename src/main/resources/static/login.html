@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17324D">
+    <title>Iniciar sesión | MiControl</title>
+    <link rel="icon" href="/assets/micontrol.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/componentes.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <script type="module" src="/js/autenticacion.js"></script>
+</head>
+<body class="autenticacion">
+    <aside class="auth-lateral">
+        <a class="marca" href="/login.html" aria-label="MiControl"><span class="marca-icono"><img src="/assets/micontrol.svg" alt="" width="22" height="22"></span><span>MiControl</span></a>
+        <div class="auth-presentacion">
+            <h2>Gestión de ingresos y egresos</h2>
+            <p>Registra los movimientos de tu negocio y consulta sus totales por mes.</p>
+            <img class="auth-ilustracion" src="/assets/resumen.svg" alt="" width="448" height="266">
+        </div>
+    </aside>
+    <main class="auth-principal">
+        <div class="auth-contenido">
+            <a class="marca marca-movil" href="/login.html" aria-label="MiControl"><span class="marca-icono"><img src="/assets/micontrol.svg" alt="" width="22" height="22"></span><span>MiControl</span></a>
+            <h1>Iniciar sesión</h1>
+            <p class="texto-secundario">Ingresa a tu cuenta para ver el resumen de tu negocio.</p>
+            
+<form id="login" method="post" class="formulario">
+    <p id="aviso-registro" class="mensaje mensaje-exito" role="status" hidden>Cuenta creada. Ya puedes iniciar sesión.</p>
+    <p class="mensaje mensaje-error" data-error role="alert" hidden></p>
+    <label>Correo electrónico
+        <input name="email" type="email" autocomplete="email" maxlength="150" placeholder="nombre@ejemplo.com" required>
+    </label>
+    <label>Contraseña
+        <input name="contrasena" type="password" autocomplete="current-password" maxlength="72" required>
+    </label>
+    <button type="submit" class="boton primario">Entrar</button>
+</form>
+            <p class="auth-enlace">¿Todavía no tienes cuenta? <a href="/registro.html">Crear cuenta</a></p>
+        </div>
+    </main>
+</body>
+</html>

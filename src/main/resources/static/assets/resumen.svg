@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 266" fill="none">
+    <defs>
+        <linearGradient id="tarjeta" x1="84" y1="30" x2="389" y2="243" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#365B86"/><stop offset="1" stop-color="#1D3758"/>
+        </linearGradient>
+        <linearGradient id="area" x1="228" y1="100" x2="228" y2="204" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7FE1C1" stop-opacity=".37"/><stop offset="1" stop-color="#7FE1C1" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <rect x="43" y="26" width="362" height="218" rx="18" fill="#10283F" opacity=".7"/>
+    <rect x="32.5" y="15.5" width="362" height="218" rx="18" fill="url(#tarjeta)" stroke="#7093BD" stroke-opacity=".52"/>
+    <rect x="52" y="36" width="19" height="19" rx="5" fill="#6EA9FF"/>
+    <path d="M58 50V45m4 5v-7m4 7v-10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="79" y="40" width="74" height="10" rx="5" fill="#D0E4FF" opacity=".66"/>
+    <rect x="55" y="72" width="100" height="45" rx="8" fill="#BFD9FF" fill-opacity=".09" stroke="#D0E4FF" stroke-opacity=".16"/>
+    <rect x="164" y="72" width="100" height="45" rx="8" fill="#BFD9FF" fill-opacity=".09" stroke="#D0E4FF" stroke-opacity=".16"/>
+    <rect x="273" y="72" width="100" height="45" rx="8" fill="#BFD9FF" fill-opacity=".09" stroke="#D0E4FF" stroke-opacity=".16"/>
+    <path d="M69 92h29m80 0h26m83 0h34" stroke="#D0E4FF" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+    <path d="M69 103h51" stroke="#80E6C7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M178 103h49" stroke="#FFB2BE" stroke-width="5" stroke-linecap="round"/>
+    <path d="M287 103h45" stroke="#8BBBFF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M58 143h312m-312 20h312m-312 20h312m-312 20h312" stroke="#AED0FC" stroke-opacity=".2"/>
+    <path d="M60 194c19-3 27-13 42-18 13-4 24 4 37 0 18-6 28-19 44-21 20-2 24 12 42 8 16-4 29-17 46-18 19-1 26 10 43 4 20-7 27-20 55-24v80H60z" fill="url(#area)"/>
+    <path d="M60 194c19-3 27-13 42-18 13-4 24 4 37 0 18-6 28-19 44-21 20-2 24 12 42 8 16-4 29-17 46-18 19-1 26 10 43 4 20-7 27-20 55-24" stroke="#80E6C7" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 199c23 1 37-11 54-10 22 1 25 7 45 2 20-5 21-11 42-11 18 0 30 5 47 2 21-4 33-10 51-8 14 2 33-1 45-7 11-6 18-7 25-8" stroke="#FFB2BE" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="369" cy="125" r="6" fill="#17324D" stroke="#80E6C7" stroke-width="3"/>
+    <circle cx="369" cy="159" r="5" fill="#17324D" stroke="#FFB2BE" stroke-width="2.5"/>
+</svg>

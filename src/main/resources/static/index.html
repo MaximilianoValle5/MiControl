@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17324D">
+    <title>Inicio | MiControl</title>
+    <link rel="icon" href="/assets/micontrol.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/componentes.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <script type="module" src="/js/navegacion.js"></script>
+</head>
+<body class="aplicacion">
+    <a class="saltar" href="#contenido">Ir al contenido</a>
+    <aside class="lateral">
+        <a class="marca" href="#inicio" aria-label="MiControl"><span class="marca-icono"><img src="/assets/micontrol.svg" alt="" width="22" height="22"></span><span>MiControl</span></a>
+        <nav id="navegacion-lateral" aria-label="Navegación principal"></nav>
+        <button class="enlace-lateral lateral-salida" id="salir" type="button">Cerrar sesión</button>
+    </aside>
+    <header class="barra">
+        <div class="negocio-actual">
+            <span id="icono-negocio" class="negocio-icono"></span>
+            <strong id="nombre-negocio">MiControl</strong>
+            <span id="moneda-negocio" class="etiqueta etiqueta-neutra" hidden></span>
+        </div>
+        <a class="cuenta-actual" href="#configuracion" aria-label="Configuración de mi cuenta">
+            <span id="nombre-usuario"></span>
+            <span class="avatar" id="avatar-usuario" aria-hidden="true"></span>
+        </a>
+    </header>
+    <main id="contenido" tabindex="-1">
+        <p class="estado-vista" role="status">Cargando tu negocio...</p>
+    </main>
+    <nav id="navegacion-movil" class="navegacion-movil" aria-label="Navegación principal"></nav>
+    <div id="aviso-global" class="aviso-global" role="status" aria-live="polite" hidden></div>
+    <dialog id="dialogo" aria-labelledby="dialogo-titulo"></dialog>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17324D">
+    <title>Crear cuenta | MiControl</title>
+    <link rel="icon" href="/assets/micontrol.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/componentes.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <script type="module" src="/js/autenticacion.js"></script>
+</head>
+<body class="autenticacion">
+    <aside class="auth-lateral">
+        <a class="marca" href="/login.html" aria-label="MiControl"><span class="marca-icono"><img src="/assets/micontrol.svg" alt="" width="22" height="22"></span><span>MiControl</span></a>
+        <div class="auth-presentacion">
+            <h2>Gestión de ingresos y egresos</h2>
+            <p>Registra los movimientos de tu negocio y consulta sus totales por mes.</p>
+            <img class="auth-ilustracion" src="/assets/resumen.svg" alt="" width="448" height="266">
+        </div>
+    </aside>
+    <main class="auth-principal">
+        <div class="auth-contenido">
+            <a class="marca marca-movil" href="/login.html" aria-label="MiControl"><span class="marca-icono"><img src="/assets/micontrol.svg" alt="" width="22" height="22"></span><span>MiControl</span></a>
+            <h1>Crear cuenta</h1>
+            <p class="texto-secundario">Completa tus datos y los de tu negocio para empezar.</p>
+            
+<form id="registro" method="post" class="formulario">
+    <p class="mensaje mensaje-error" data-error role="alert" hidden></p>
+    <fieldset>
+        <legend>Tus datos</legend>
+        <div class="campos">
+            <label>Nombre
+                <input name="perfil.nombre" autocomplete="name" maxlength="100" required>
+            </label>
+            <label>Correo electrónico
+                <input name="perfil.email" type="email" autocomplete="email" maxlength="150" required>
+            </label>
+            <label class="ancho-completo">Contraseña
+                <input name="contrasena" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+                <span class="ayuda">Usa al menos 8 caracteres.</span>
+            </label>
+        </div>
+    </fieldset>
+    <fieldset>
+        <legend>Tu negocio</legend>
+        <div class="campos">
+            <label class="ancho-completo">Nombre del negocio
+                <input name="negocio.nombre" maxlength="120" required>
+            </label>
+            <label>Moneda
+                <input name="negocio.moneda" list="monedas" value="ARS" maxlength="3" pattern="[A-Za-z]{3}" required>
+                <datalist id="monedas">
+                    <option value="ARS">Peso argentino</option><option value="USD">Dólar estadounidense</option>
+                    <option value="EUR">Euro</option><option value="BRL">Real brasileño</option>
+                    <option value="UYU">Peso uruguayo</option><option value="CLP">Peso chileno</option>
+                </datalist>
+            </label>
+            <label>Saldo inicial <span class="ayuda">(opcional)</span>
+                <input name="negocio.saldoInicial" type="number" inputmode="decimal" min="0" max="999999999999.99" step="0.01" placeholder="0,00">
+            </label>
+            <label class="ancho-completo">Descripción <span class="ayuda">(opcional)</span>
+                <textarea name="negocio.descripcion" maxlength="250" rows="2"></textarea>
+            </label>
+        </div>
+    </fieldset>
+    <button class="boton primario" type="submit">Crear mi cuenta</button>
+</form>
+            <p class="auth-enlace">¿Ya tienes cuenta? <a href="/login.html">Iniciar sesión</a></p>
+        </div>
+    </main>
+</body>
+</html>
